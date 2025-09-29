@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.pineypiney.voxel_editor.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"GuiRendererMixin",
+		"MinecraftClientMixin",
+		"RenderSystemMixin",
+		"WorldRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

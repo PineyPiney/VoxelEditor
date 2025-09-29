@@ -1,0 +1,59 @@
+{
+	"schemaVersion": 1,
+	"id": "pve",
+	"version": "${version}",
+	"name": "Piney's Voxel Editor",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/pve/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			{
+				"value": "com.pineypiney.voxel_editor.VoxelEditor",
+				"adapter": "kotlin"
+			}
+		],
+		"client": [
+			{
+				"value": "com.pineypiney.voxel_editor.VoxelEditorClient",
+				"adapter": "kotlin"
+			}
+		],
+		"modmenu": [
+			{
+				"value": "com.pineypiney.voxel_editor.ModMenuApiImpl",
+				"adapter": "kotlin"
+			}
+		]
+	},
+	"mixins": [
+		"pve.mixins.json",
+		{
+			"config": "pve.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*",
+		"fabric-language-kotlin": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	},
+	"custom": {
+		"loom:injected_interfaces": {
+			"net/minecraft/client/MinecraftClient": ["com/pineypiney/voxel_editor/interfaces/client/IClient"]
+		}
+	}
+}

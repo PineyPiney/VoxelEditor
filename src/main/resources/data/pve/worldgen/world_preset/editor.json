@@ -1,0 +1,11 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "pve:editor",
+      "generator": {
+        "type": "pve:editor",
+        "biome": "minecraft:plains"
+      }
+    }
+  }
+}

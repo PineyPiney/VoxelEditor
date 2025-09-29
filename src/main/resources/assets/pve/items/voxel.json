@@ -1,0 +1,38 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "pve:block/voxel",
+    "tints": [
+      {
+        "type": "custom_model_data",
+        "index": 0,
+        "default": 3446251
+      },
+      {
+        "type": "custom_model_data",
+        "index": 1,
+        "default": 3446251
+      },
+      {
+        "type": "custom_model_data",
+        "index": 2,
+        "default": 3446251
+      },
+      {
+        "type": "custom_model_data",
+        "index": 3,
+        "default": 3446251
+      },
+      {
+        "type": "custom_model_data",
+        "index": 4,
+        "default": 3446251
+      },
+      {
+        "type": "custom_model_data",
+        "index": 5,
+        "default": 3446251
+      }
+    ]
+  }
+}

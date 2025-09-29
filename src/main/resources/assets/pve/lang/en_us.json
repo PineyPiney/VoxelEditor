@@ -1,0 +1,29 @@
+{
+  "itemGroup.voxels": "Voxels",
+
+  "item.pve.voxel": "Voxel",
+  "item.pve.noxel": "Noxel",
+
+  "generator.pve.editor": "Voxel Editor World",
+
+  "key.category.pve": "Piney's Voxel Editor",
+  "key.pve.areaSelection": "Area Selection",
+  "key.pve.clearSelection": "Clear Area Selection",
+  "key.pve.openColourPicker": "Open Colour Picker",
+  "key.pve.exportModel": "Export Model",
+
+  "options.pve.title": "Voxel Export Options",
+  "options.pve.saveLocation": "File Location",
+  "options.pve.exportType": "Export Type",
+  "options.pve.exportType.obj": "OBJ",
+  "options.pve.exportType.gltf": "GLTF",
+  "options.pve.exportType.glb": "GLB",
+  "options.pve.colourStorage": "Colour Storage",
+  "options.pve.colourStorage.vertexColours": "Vertex Colour",
+  "options.pve.colourStorage.texture": "Colour Texture",
+  "options.pve.includeNormals": "Include Normals",
+  "options.pve.includeTangents": "Include Tangents",
+  "options.pve.export": "Export",
+
+  "picker.pve.done": "Pick Colour"
+}
